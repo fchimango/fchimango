@@ -9,7 +9,7 @@
   <b>Linguagens:</b> TypeScript, JavaScript, Python, Java, Kotlin, HTML e CSS<br />
   <b>Frameworks e plataformas:</b> Vue e Nuxt, FastAPI, Android<br />
   <b>Ferramentas:</b> Git, GitHub e GitHub Actions<br />
-  <b>IA e agentes:</b> Claude Code<br />
+  <b>IA e agentes:</b> Claude Code, Codex e Orca<br />
   <b>Habilidades:</b> comunicação com clientes, levantamento de requisitos e qualidade de software
 </p>
 
