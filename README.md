@@ -1,5 +1,18 @@
 <h1 data-importer="text" align="center">Olá, eu sou Felipy</h1>
 
+<p align="center">
+  Estudante de Engenharia de Software (8º período) com 6 anos de experiência em comunicação entre cliente e produto,
+  traduzindo o que as pessoas precisam em soluções que o time consegue construir.
+</p>
+
+<p align="center">
+  <b>Linguagens:</b> TypeScript, JavaScript, Python, Java, Kotlin, HTML e CSS<br />
+  <b>Frameworks e plataformas:</b> Vue e Nuxt, FastAPI, Android<br />
+  <b>Ferramentas:</b> Git, GitHub e GitHub Actions<br />
+  <b>IA e agentes:</b> Claude Code<br />
+  <b>Habilidades:</b> comunicação com clientes, levantamento de requisitos e qualidade de software
+</p>
+
 ###
 
 <div data-importer="techs" align="center">
